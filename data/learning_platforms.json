@@ -1,0 +1,102 @@
+{
+  "python": {
+    "platforms": [
+      {"name": "Coursera", "course": "Python for Everybody Specialization (Univ of Michigan)", "url": "https://www.coursera.org/specializations/python", "level": "Beginner to Intermediate", "type": "Interactive Course"},
+      {"name": "freeCodeCamp", "course": "Scientific Computing with Python & 10-Hour Python Course", "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/", "level": "Beginner", "type": "Free Certification"},
+      {"name": "Official Docs", "course": "Official Python 3 Documentation & Tutorial", "url": "https://docs.python.org/3/tutorial/", "level": "All Levels", "type": "Documentation"}
+    ]
+  },
+  "machine learning": {
+    "platforms": [
+      {"name": "Coursera", "course": "Machine Learning Specialization by Andrew Ng (DeepLearning.AI)", "url": "https://www.coursera.org/specializations/machine-learning-introduction", "level": "Beginner to Intermediate", "type": "Specialization"},
+      {"name": "YouTube", "course": "StatQuest with Josh Starmer - Machine Learning Playlist", "url": "https://www.youtube.com/c/joshstarmer", "level": "Intuitive / Visual", "type": "Video Series"},
+      {"name": "Fast.ai", "course": "Practical Deep Learning for Coders", "url": "https://course.fast.ai/", "level": "Hands-on", "type": "Free Course"}
+    ]
+  },
+  "deep learning": {
+    "platforms": [
+      {"name": "Coursera", "course": "Deep Learning Specialization (DeepLearning.AI)", "url": "https://www.coursera.org/specializations/deep-learning", "level": "Intermediate", "type": "Specialization"},
+      {"name": "YouTube", "course": "3Blue1Brown - Neural Networks Masterclass", "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", "level": "Foundational / Math", "type": "Free Video Series"}
+    ]
+  },
+  "pytorch": {
+    "platforms": [
+      {"name": "Official Docs", "course": "PyTorch Official Tutorials - Deep Learning with PyTorch: A 60 Minute Blitz", "url": "https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html", "level": "Hands-on", "type": "Interactive Documentation"},
+      {"name": "freeCodeCamp", "course": "PyTorch for Deep Learning Bootcamp (Daniel Bourke)", "url": "https://www.freecodecamp.org/news/learn-pytorch-for-deep-learning-in-day/", "level": "Complete Guide", "type": "Free Video Bootcamp"},
+      {"name": "Udemy", "course": "PyTorch for Deep Learning with Python", "url": "https://www.udemy.com/course/pytorch-for-deep-learning-with-python-bootcamp/", "level": "Intermediate", "type": "Video Course"}
+    ]
+  },
+  "tensorflow": {
+    "platforms": [
+      {"name": "Coursera", "course": "DeepLearning.AI TensorFlow Developer Professional Certificate", "url": "https://www.coursera.org/professional-certificates/tensorflow-in-practice", "level": "Intermediate", "type": "Certificate"},
+      {"name": "Official Docs", "course": "TensorFlow Core Tutorials", "url": "https://www.tensorflow.org/tutorials", "level": "Hands-on", "type": "Documentation"}
+    ]
+  },
+  "natural language processing": {
+    "platforms": [
+      {"name": "Coursera", "course": "Natural Language Processing Specialization (DeepLearning.AI)", "url": "https://www.coursera.org/specializations/natural-language-processing", "level": "Intermediate", "type": "Specialization"},
+      {"name": "Hugging Face", "course": "The Hugging Face NLP Course", "url": "https://huggingface.co/learn/nlp-course", "level": "Advanced Hands-on", "type": "Free Open-Source Course"},
+      {"name": "Stanford Online (YouTube)", "course": "CS224N: Natural Language Processing with Deep Learning", "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ", "level": "University Masterclass", "type": "Lecture Series"}
+    ]
+  },
+  "react": {
+    "platforms": [
+      {"name": "Official Docs", "course": "React.dev - The Official Interactive React Tutorial", "url": "https://react.dev/learn", "level": "Beginner to Advanced", "type": "Interactive Docs"},
+      {"name": "freeCodeCamp", "course": "React Course 2024 - Beginner to Advanced", "url": "https://www.youtube.com/watch?v=bMknfKXIFA8", "level": "Beginner", "type": "Free Video Course"},
+      {"name": "Udemy", "course": "React - The Complete Guide (by Maximilian Schwarzmüller)", "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/", "level": "Comprehensive", "type": "Paid Course"}
+    ]
+  },
+  "docker": {
+    "platforms": [
+      {"name": "Docker Labs", "course": "Official Getting Started Tutorial & Play with Docker", "url": "https://www.docker.com/101-tutorial/", "level": "Beginner", "type": "Interactive Sandbox"},
+      {"name": "YouTube", "course": "Docker Tutorial for Beginners by TechWorld with Nana", "url": "https://www.youtube.com/watch?v=3c-iBn73dDE", "level": "Beginner", "type": "Free Video Tutorial"},
+      {"name": "Coursera", "course": "Introduction to Containers with Docker & Kubernetes (IBM)", "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift", "level": "Intermediate", "type": "Course"}
+    ]
+  },
+  "kubernetes": {
+    "platforms": [
+      {"name": "Linux Foundation (edX)", "course": "Introduction to Kubernetes (LFS158x)", "url": "https://www.edx.org/learn/kubernetes/the-linux-foundation-introduction-to-kubernetes", "level": "Intermediate", "type": "Free Certificate Audit"},
+      {"name": "YouTube", "course": "Kubernetes Course for Beginners - Nana Janashia", "url": "https://www.youtube.com/watch?v=X48VuDVv0do", "level": "Foundational", "type": "Free Video Tutorial"}
+    ]
+  },
+  "aws": {
+    "platforms": [
+      {"name": "AWS Skill Builder", "course": "AWS Cloud Practitioner Essentials", "url": "https://explore.skillbuilder.aws/learn", "level": "Beginner", "type": "Official Free Training"},
+      {"name": "freeCodeCamp", "course": "AWS Certified Solutions Architect Associate Full Course", "url": "https://www.youtube.com/watch?v=Ia-UEYYR44s", "level": "Intermediate", "type": "Free Certification Prep"},
+      {"name": "A Cloud Guru / Pluralsight", "course": "AWS Certified Developer Associate", "url": "https://www.pluralsight.com/cloud-guru", "level": "Professional", "type": "Hands-on Labs"}
+    ]
+  },
+  "sql": {
+    "platforms": [
+      {"name": "Mode Analytics / SQLBolt", "course": "SQLBolt - Learn SQL with simple, interactive exercises", "url": "https://sqlbolt.com/", "level": "Beginner", "type": "Interactive Practice"},
+      {"name": "Coursera", "course": "SQL for Data Science (UC Davis)", "url": "https://www.coursera.org/learn/sql-for-data-science", "level": "Beginner", "type": "Course"},
+      {"name": "LeetCode", "course": "LeetCode Top SQL 50 Study Plan", "url": "https://leetcode.com/studyplan/top-sql-50/", "level": "Intermediate / Interview", "type": "Coding Challenges"}
+    ]
+  },
+  "fastapi": {
+    "platforms": [
+      {"name": "Official Docs", "course": "FastAPI Interactive Tutorial (Tiangolo)", "url": "https://fastapi.tiangolo.com/tutorial/", "level": "Beginner to Advanced", "type": "Documentation & Swagger Playground"},
+      {"name": "YouTube", "course": "FastAPI Full Course 2024 - Sanjeev Thiyagarajan", "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA", "level": "Comprehensive Hands-on", "type": "Free Video Series"}
+    ]
+  },
+  "django": {
+    "platforms": [
+      {"name": "Official Docs", "course": "Writing your first Django app - Official Polls Tutorial", "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/", "level": "Beginner", "type": "Interactive Guide"},
+      {"name": "Coursera", "course": "Django for Everybody (Univ of Michigan)", "url": "https://www.coursera.org/specializations/django", "level": "Intermediate", "type": "Specialization"}
+    ]
+  },
+  "node.js": {
+    "platforms": [
+      {"name": "Nodejs.org", "course": "Official Node.js Guides & Learn Platform", "url": "https://nodejs.org/en/learn", "level": "Beginner to Intermediate", "type": "Documentation"},
+      {"name": "freeCodeCamp", "course": "Node.js and Express.js - Full Course", "url": "https://www.freecodecamp.org/news/free-node-course-for-beginners/", "level": "Hands-on", "type": "Free Video Course"}
+    ]
+  },
+  "default_fallback": {
+    "platforms": [
+      {"name": "Coursera", "course": "Search certified specializations on {skill}", "url": "https://www.coursera.org/search?query={skill}", "level": "All Levels", "type": "Accredited University Course"},
+      {"name": "Udemy", "course": "Top rated video bootcamps for {skill}", "url": "https://www.udemy.com/courses/search/?q={skill}", "level": "Practical / Project-based", "type": "Video Bootcamp"},
+      {"name": "YouTube", "course": "Free complete tutorial playlist for {skill}", "url": "https://www.youtube.com/results?search_query={skill}+crash+course+tutorial", "level": "Free Video Crash Course", "type": "Self-paced Video"},
+      {"name": "freeCodeCamp / GeeksforGeeks", "course": "Detailed documentation and guided problems on {skill}", "url": "https://www.google.com/search?q={skill}+tutorial+freecodecamp+geeksforgeeks", "level": "Hands-on Guides", "type": "Articles & Practice"}
+    ]
+  }
+}

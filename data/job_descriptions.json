@@ -1,0 +1,221 @@
+[
+  {
+    "id": "JOB-101",
+    "title": "Machine Learning Engineer",
+    "company": "DeepMind Innovations / TechCorp",
+    "location": "Bangalore / Remote",
+    "min_experience_years": 2,
+    "required_skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "scikit-learn",
+      "data structures"
+    ],
+    "preferred_skills": [
+      "docker",
+      "transformers",
+      "natural language processing",
+      "fastapi",
+      "aws"
+    ],
+    "required_degree": "Bachelor or Master in Computer Science, AI, or Data Science",
+    "description": "We are seeking a talented Machine Learning Engineer to design, build, and deploy production-grade deep learning and NLP models. You will work with PyTorch, scikit-learn, and state-of-the-art architectures. Experience with REST APIs via FastAPI and containerization using Docker is a strong plus. Key responsibilities include feature engineering, model training, evaluation, and pipeline deployment."
+  },
+  {
+    "id": "JOB-102",
+    "title": "Full Stack Software Developer",
+    "company": "NexGen Solutions",
+    "location": "Hyderabad / Hybrid",
+    "min_experience_years": 1,
+    "required_skills": [
+      "react",
+      "javascript",
+      "typescript",
+      "node.js",
+      "rest api",
+      "html5",
+      "css3"
+    ],
+    "preferred_skills": [
+      "next.js",
+      "tailwind css",
+      "postgresql",
+      "docker",
+      "git"
+    ],
+    "required_degree": "Bachelor's Degree in Computer Science, Information Technology, or relevant field",
+    "description": "Looking for an energetic Full Stack Developer proficient in React, TypeScript, and Node.js. You will develop responsive modern web interfaces, integrate backend REST APIs, and optimize frontend web vitals. Knowledge of PostgreSQL, Docker, and modern styling frameworks like Tailwind CSS is highly valued."
+  },
+  {
+    "id": "JOB-103",
+    "title": "Backend Python / FastAPI Engineer",
+    "company": "CloudScale Systems",
+    "location": "Bengaluru / On-site",
+    "min_experience_years": 3,
+    "required_skills": [
+      "python",
+      "fastapi",
+      "postgresql",
+      "redis",
+      "docker",
+      "microservices"
+    ],
+    "preferred_skills": [
+      "kubernetes",
+      "aws",
+      "celery",
+      "system design",
+      "ci/cd"
+    ],
+    "required_degree": "B.Tech/B.E in Computer Science or equivalent practical experience",
+    "description": "CloudScale is hiring a Senior Backend Engineer with deep experience in Python, FastAPI, and relational databases. You will architect high-throughput microservices, implement distributed caching with Redis, and containerize services with Docker and Kubernetes on AWS."
+  },
+  {
+    "id": "JOB-104",
+    "title": "Data Scientist - NLP & Analytics",
+    "company": "Cognitive Insights AI",
+    "location": "Mumbai / Remote",
+    "min_experience_years": 2,
+    "required_skills": [
+      "python",
+      "natural language processing",
+      "pandas",
+      "numpy",
+      "machine learning",
+      "scikit-learn"
+    ],
+    "preferred_skills": [
+      "transformers",
+      "spacy",
+      "data visualization",
+      "sql",
+      "pytorch"
+    ],
+    "required_degree": "Degree in Data Science, Statistics, Mathematics, or Computer Science",
+    "description": "Join our analytics team to build NLP extraction systems, sentiment analyzers, and predictive models. Must have hands-on command over Python, Pandas, NumPy, text tokenization, TF-IDF, and modern NLP embeddings. Experience extracting unstructured document insights is key."
+  },
+  {
+    "id": "JOB-105",
+    "title": "DevOps & Cloud Infrastructure Engineer",
+    "company": "Starlight Cloud Labs",
+    "location": "Pune / Hybrid",
+    "min_experience_years": 3,
+    "required_skills": [
+      "docker",
+      "kubernetes",
+      "aws",
+      "linux",
+      "ci/cd",
+      "terraform"
+    ],
+    "preferred_skills": [
+      "python",
+      "ansible",
+      "github actions",
+      "prometheus",
+      "bash"
+    ],
+    "required_degree": "B.Tech / B.E in CS / IT / Electronics",
+    "description": "We are seeking a DevOps Engineer with expertise in AWS cloud services, Kubernetes cluster administration, and Infrastructure as Code using Terraform. Automate CI/CD pipelines, monitor microservices infrastructure, and maintain 99.99% uptime."
+  },
+  {
+    "id": "JOB-106",
+    "title": "Junior Frontend Engineer",
+    "company": "WebCraft Studios",
+    "location": "Remote",
+    "min_experience_years": 0,
+    "required_skills": [
+      "html5",
+      "css3",
+      "javascript",
+      "react",
+      "git"
+    ],
+    "preferred_skills": [
+      "tailwind css",
+      "redux",
+      "figma",
+      "typescript"
+    ],
+    "required_degree": "Bachelor in Computer Science, BCA, or self-taught portfolio",
+    "description": "Great opportunity for freshers and junior developers to work with modern React, JavaScript, HTML, and CSS. You will translate UI/UX designs into pixel-perfect components, manage application state, and collaborate via Git version control."
+  },
+  {
+    "id": "JOB-107",
+    "title": "AI Research Scientist - Computer Vision & Deep Learning",
+    "company": "VisionTech Labs",
+    "location": "Bangalore / On-site",
+    "min_experience_years": 4,
+    "required_skills": [
+      "python",
+      "pytorch",
+      "deep learning",
+      "computer vision",
+      "opencv",
+      "algorithms"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "cuda",
+      "docker",
+      "c++",
+      "transformers"
+    ],
+    "required_degree": "Master's or Ph.D. in Computer Vision, Artificial Intelligence, or Electrical Engineering",
+    "description": "Lead cutting-edge research in object detection, segmentation, and vision foundation models. Expertise in PyTorch, OpenCV, CUDA optimization, and neural architecture search is essential."
+  },
+  {
+    "id": "JOB-108",
+    "title": "Java Spring Boot Backend Developer",
+    "company": "FinGlobal Financial Services",
+    "location": "Chennai / Hybrid",
+    "min_experience_years": 2,
+    "required_skills": [
+      "java",
+      "spring boot",
+      "mysql",
+      "rest api",
+      "microservices",
+      "object oriented programming"
+    ],
+    "preferred_skills": [
+      "kafka",
+      "docker",
+      "junit",
+      "hibernate",
+      "aws"
+    ],
+    "required_degree": "B.Tech/B.E. in CS / IT or MCA",
+    "description": "Develop secure, compliant banking microservices using Java 17, Spring Boot, Hibernate, and MySQL. Write unit tests with JUnit and handle asynchronous messaging with Apache Kafka."
+  },
+  {
+    "id": "JOB-109",
+    "title": "software developer",
+    "company": "wipro",
+    "location": "Hyderabad / Remote",
+    "min_experience_years": 3,
+    "required_skills": [
+      "python",
+      "java",
+      "c",
+      "html",
+      "css",
+      "javascript",
+      "react js",
+      "node js",
+      "ai tools",
+      "oops"
+    ],
+    "preferred_skills": [
+      "java",
+      "c",
+      "python",
+      "html",
+      "react js"
+    ],
+    "required_degree": "B.Tech in Computer Science or equivalent",
+    "description": "maintain"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CANDIDATE-01",
+    "name": "Aarav Sharma",
+    "target_role": "Machine Learning Engineer",
+    "education": "B.Tech in Computer Science and Engineering, 2023",
+    "experience_years": 2.5,
+    "skills": ["python", "machine learning", "deep learning", "pytorch", "scikit-learn", "pandas", "numpy", "data structures", "git", "sql"],
+    "summary": "Passionate Machine Learning Engineer with 2.5 years of experience developing predictive models and deep learning pipelines using PyTorch and scikit-learn. Built end-to-end sentiment classification systems and optimized computer vision models. Proficient in Python, SQL data extraction, and model evaluation metrics.",
+    "projects": "1. Multi-modal Medical Image Classifier with PyTorch and ResNet. 2. Real-time Customer Churn Prediction using XGBoost and scikit-learn. 3. Resume text parsing and NER extraction engine."
+  },
+  {
+    "id": "CANDIDATE-02",
+    "name": "Priya Patel",
+    "target_role": "Frontend / Full Stack Developer",
+    "education": "Bachelor of Engineering in Information Technology, 2022",
+    "experience_years": 2.0,
+    "skills": ["react", "javascript", "typescript", "html5", "css3", "tailwind css", "redux", "git", "rest api"],
+    "summary": "Frontend software engineer with 2 years of experience crafting high-performance, responsive web applications with React, TypeScript, and modern CSS frameworks. Experienced in state management with Redux and integrating RESTful APIs.",
+    "projects": "1. E-Commerce Web Storefront with React, Redux Toolkit, and Tailwind CSS. 2. Real-time Collaborative Task Board with WebSocket and TypeScript. 3. Interactive Analytics Dashboard."
+  },
+  {
+    "id": "CANDIDATE-03",
+    "name": "Rohan Deshmukh",
+    "target_role": "DevOps & Cloud Engineer",
+    "education": "B.Tech in Electronics & Telecommunication, 2021",
+    "experience_years": 3.5,
+    "skills": ["docker", "kubernetes", "aws", "linux", "ci/cd", "git", "bash", "terraform", "python"],
+    "summary": "DevOps Engineer with 3.5 years of experience automating cloud deployments and orchestrating container workloads on AWS with Docker and Kubernetes. Expert in Terraform infrastructure as code and Jenkins CI/CD pipelines.",
+    "projects": "1. Automated Multi-region Kubernetes Cluster Provisioning with Terraform. 2. Zero-downtime CI/CD deployment pipeline with GitHub Actions and Docker. 3. Centralized logging and Prometheus monitoring stack."
+  }
+]
